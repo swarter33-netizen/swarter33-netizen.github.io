@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.swarter33_netizen.twa",
+        "sha256_cert_fingerprints": ["1A:E5:FC:2A:98:09:B7:02:96:19:2C:49:91:D9:0C:67:86:01:3B:1C:F5:AD:FB:A7:78:83:C9:79:3E:AC:3D:53"]
+      }
+    }]
